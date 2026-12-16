@@ -21,6 +21,7 @@ Materi `PAA_greedy1.pptx` membahas pendekatan optimasi **Algoritma Greedy** (*"t
 | 1 | Penukaran Uang (*Coin Change*) | `01_PenukaranUangGreedy.cpp` | Koin nominal terbesar lebih dulu | Tidak selalu | $\mathcal{O}(n \log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(n)$ |
 | 2 | Minimisasi Waktu Sistem (Penjadwalan) | `02_PenjadwalanPelangganGreedy.cpp` | Waktu layanan $t_i$ terkecil lebih dulu | **Selalu Optimal** | $\mathcal{O}(n \log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(n)$ |
 | 3 | Integer Knapsack 0/1 (3 Heuristik) | `03_IntegerKnapsackGreedy.cpp` | Profit max, Weight min, Density ($p_i/w_i$) max | Tidak selalu | $\mathcal{O}(n \log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(n)$ |
+| 4 | 0/1 Knapsack: Greedy vs State-Space Tree | `KnapsackGreedyDanTree.cpp` | Profit, Weight, Density vs Eksak Tree Search | Tree: **Selalu Optimal** | Greedy: $\mathcal{O}(n \log n)$ / Tree: $\mathcal{O}(2^n)$ | $\mathcal{O}(n)$ |
 
 ---
 
@@ -50,6 +51,12 @@ New-Item -ItemType Directory -Force -Path "output/07_algoritma_greedy" | Out-Nul
    ```powershell
    g++ -std=c++17 -Wall -Wextra src/07_algoritma_greedy/03_IntegerKnapsackGreedy.cpp -o output/07_algoritma_greedy/03_IntegerKnapsackGreedy.exe
    .\output\07_algoritma_greedy\03_IntegerKnapsackGreedy.exe
+   ```
+
+4. **0/1 Knapsack: Greedy vs State-Space Tree ($K = 100$)**
+   ```powershell
+   g++ -std=c++17 -Wall -Wextra src/07_algoritma_greedy/KnapsackGreedyDanTree.cpp -o output/07_algoritma_greedy/knapsack.exe
+   .\output\07_algoritma_greedy\knapsack.exe
    ```
 
 ### Compile Seluruh File Sekaligus

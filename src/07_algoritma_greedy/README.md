@@ -22,6 +22,7 @@ Materi `PAA_greedy1.pptx` membahas pendekatan optimasi **Algoritma Greedy** (*"t
 | 2 | Minimisasi Waktu Sistem (Penjadwalan) | `02_PenjadwalanPelangganGreedy.cpp` | Waktu layanan $t_i$ terkecil lebih dulu | **Selalu Optimal** | $\mathcal{O}(n \log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(n)$ |
 | 3 | Integer Knapsack 0/1 (3 Heuristik) | `03_IntegerKnapsackGreedy.cpp` | Profit max, Weight min, Density ($p_i/w_i$) max | Tidak selalu | $\mathcal{O}(n \log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(n)$ |
 | 4 | 0/1 Knapsack: Greedy vs State-Space Tree | `KnapsackGreedyDanTree.cpp` | Profit, Weight, Density vs Eksak Tree Search | Tree: **Selalu Optimal** | Greedy: $\mathcal{O}(n \log n)$ / Tree: $\mathcal{O}(2^n)$ | $\mathcal{O}(n)$ |
+| 5 | Minimum Spanning Tree (Kruskal) | `04_KruskalMSTGreedy.cpp` | Sisi bobot terkecil tanpa siklus (DSU) | **Selalu Optimal** | $\mathcal{O}(E \log E)$ | $\mathcal{O}(V + E)$ |
 
 ---
 
@@ -57,6 +58,12 @@ New-Item -ItemType Directory -Force -Path "output/07_algoritma_greedy" | Out-Nul
    ```powershell
    g++ -std=c++17 -Wall -Wextra src/07_algoritma_greedy/KnapsackGreedyDanTree.cpp -o output/07_algoritma_greedy/knapsack.exe
    .\output\07_algoritma_greedy\knapsack.exe
+   ```
+
+5. **Minimum Spanning Tree (Kruskal's Algorithm)**
+   ```powershell
+   g++ -std=c++17 -O2 -Wall -Wextra src/07_algoritma_greedy/04_KruskalMSTGreedy.cpp -o output/07_algoritma_greedy/04_KruskalMSTGreedy.exe
+   .\output\07_algoritma_greedy\04_KruskalMSTGreedy.exe
    ```
 
 ### Compile Seluruh File Sekaligus
